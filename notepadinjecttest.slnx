@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="notepadinjecttest/notepadinjecttest.vcxproj" Id="895dcf56-8b84-465a-9057-cf7b6d15ac26" />
+</Solution>
